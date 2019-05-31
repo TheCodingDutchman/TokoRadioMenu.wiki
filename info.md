@@ -6,5 +6,5 @@
 
 **License:** AGPL-v3
 
-**Contributors:**
+**Large contributors:**
 * GameMaster2030
