@@ -2,7 +2,8 @@
 * Tokovoip
 
 **Used in this script:**
-* [NativeUILua-Reloaded](https://github.com/TheStonedRaider/SR_TokoRadioswitch)
+* ~[NativeUILua-Reloaded](https://github.com/TheStonedRaider/SR_TokoRadioswitch)~
+* [NativeUI](https://github.com/FrazzIe/NativeUILua)
 
 **License:** AGPL-v3
 
