@@ -1,5 +1,6 @@
 **Dependencies:**
 * Tokovoip
+* NativeUI
 
 **Used in this script:**
 * ~[NativeUILua-Reloaded](https://github.com/TheStonedRaider/SR_TokoRadioswitch)~
