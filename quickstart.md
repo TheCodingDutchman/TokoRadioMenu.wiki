@@ -4,3 +4,4 @@ Then put both into the resource folder and add to the server.cfg:
 start NativeUI
 start TokoRadioMenu
 ```
+You can open the menu by pressing `B` in game.
